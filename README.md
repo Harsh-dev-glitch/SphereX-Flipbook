@@ -52,16 +52,6 @@ Data Sources
  Proper motion, parallax, and variability: Steps through 6-month survey sweeps to surface high proper-motion stars (Barnard’s Star), cold faint brown dwarfs missed by standard color cuts (WISE 0855), and variable stars changing in brightness (RW Aurigae, R Draconis).
  Quality flags and exploratory scope: Pulls pixel-status and contamination flags from IRSA to filter out instrumental artifacts. Any moving or variable target flagged in the viewer is an exploratory candidate and needs follow-up spectroscopic or photometric confirmation.
 
-# The Team
-* **Kamalesh Krithik** — Integration, Presentation:Project architecture, README documentation,
-* **Ramsha Rais** — Backend Data Engineer: Python pipeline, Astropy/PyVO integration, and IRSA SIA2 API data querying.
-* **Harsh Sahu** — Frontend Web Developer: UI/UX layout, coordinate search interface, and flipbook controls.
-* **Piyush Warang** — Data & Systems Specialist: FITS image parsing, cache optimization, and target preset validation.
-# Getting Started
-* **Prerequisites**
-* Git
-* Python 3.9+
-* Modern web browser (Chrome, Firefox, Edge, Safari)
 # Installation
 ```
  git clone [https://github.com/rr-codes4/SPHEREX-Sky-Viewer.git](https://github.com/rr-codes4/SPHEREX-Sky-Viewer.git)
