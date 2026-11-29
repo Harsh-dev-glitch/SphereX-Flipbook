@@ -1,0 +1,17 @@
+{
+  "name": "bare-brainers-spherex-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal SPHEREx public sky explorer with a pinned Aladin Lite v3 engine",
+  "scripts": {
+    "test:unit": "node --test tests/frontend.test.js",
+    "test:browser": "playwright test",
+    "test:browser:repeat": "playwright test --repeat-each=3",
+    "check": "node --check frontend/assets/explorer.js && node --check frontend/assets/controls.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@playwright/test": "1.65.1"
+  }
+}
