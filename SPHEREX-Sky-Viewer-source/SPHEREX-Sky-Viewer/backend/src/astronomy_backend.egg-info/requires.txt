@@ -1,0 +1,6 @@
+astropy
+pyvo
+requests
+
+[test]
+pytest

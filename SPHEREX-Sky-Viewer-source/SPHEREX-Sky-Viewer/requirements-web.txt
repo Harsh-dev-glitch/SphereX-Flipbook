@@ -1,0 +1,13 @@
+# Isolated web application environment; the original library remains editable.
+-e ./backend
+astropy==8.0.2
+pyvo==1.10.0
+requests==2.34.2
+fastapi==0.163.1
+uvicorn==0.54.0
+reproject==0.21.0
+photutils==3.1.1
+Pillow==13.0.0
+numpy==2.5.4
+pytest==9.2.0
+httpx==0.28.1
